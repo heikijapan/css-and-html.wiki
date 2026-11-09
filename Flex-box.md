@@ -6,5 +6,7 @@ Flex has `row, column, row reverse, column reverse` properties for Flex directio
 
 - `justify-content: space-around;` - this allows to align items with flex-box activated.
 
+- `align-items: center` this aligns items to cross-axes. 
+
 
 
