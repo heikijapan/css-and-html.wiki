@@ -6,7 +6,6 @@ Flex has `row, column, row reverse, column reverse` properties for Flex directio
 
 - `justify-content: space-around;` - this allows to align items with flex-box activated.
 
-- `align-items: center` this aligns items to cross-axes. 
+- `align-items: center` this aligns items to cross-axes.
 
-
-
+- `gap: 16px 8px` --> adds gap between flex items, 1st number is for ROW gap and the 2nd is for COLUMN gap; but if just one number is defined, then that is for both row and column.
